@@ -32,5 +32,5 @@ MEDIA_ROOT = BASE_DIR / "media"  # uploaded images are saved here
 USE_TZ = True
 REST_FRAMEWORK = {"DEFAULT_AUTHENTICATION_CLASSES": ["rest_framework.authentication.TokenAuthentication"], "DEFAULT_RENDERER_CLASSES": ["rest_framework.renderers.JSONRenderer"]}
 CSRF_TRUSTED_ORIGINS = [
-    "https://projectadslive.netlify.app/",    
+    "https://projectadslive.netlify.app",    
 ]
