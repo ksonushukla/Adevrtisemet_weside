@@ -26,7 +26,7 @@ else:
     }}
 AUTH_PASSWORD_VALIDATORS = [{"NAME": "django.contrib.auth.password_validation.MinimumLengthValidator"}]
 DEFAULT_AUTO_FIELD = "django.db.models.BigAutoField"
-CORS_ALLOWED_ORIGINS = ["http://localhost:5173","https://projectadslive.netlify.app/"]  # the React dev server
+CORS_ALLOWED_ORIGINS = ["http://localhost:5173","http://127.0.0.1:5173","https://projectadslive.netlify.app"]  # the React dev server
 MEDIA_URL = "/media/"
 MEDIA_ROOT = BASE_DIR / "media"  # uploaded images are saved here
 USE_TZ = True
