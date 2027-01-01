@@ -3,7 +3,8 @@ import os
 from pathlib import Path
 BASE_DIR = Path(__file__).resolve().parent.parent
 SECRET_KEY = os.getenv("SECRET_KEY", "dev-only-key-change-me-before-deploying-1234567890")
-DEBUG = os.getenv("DEBUG", "0") == "1"  # set DEBUG=0 in production
+# DEBUG = os.getenv("DEBUG", "0") == "1"  # set DEBUG=0 in production
+DEBUG = False  # local use only
 ALLOWED_HOSTS = ["localhost", "127.0.0.1","adevrtisemet-weside-2.onrender.com"]
 INSTALLED_APPS = [
     "django.contrib.auth", "django.contrib.contenttypes",
