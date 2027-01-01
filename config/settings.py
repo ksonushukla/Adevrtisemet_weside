@@ -4,7 +4,7 @@ from pathlib import Path
 BASE_DIR = Path(__file__).resolve().parent.parent
 SECRET_KEY = os.getenv("SECRET_KEY", "dev-only-key-change-me-before-deploying-1234567890")
 DEBUG = os.getenv("DEBUG", "1") == "1"  # set DEBUG=0 in production
-ALLOWED_HOSTS = ["localhost", "127.0.0.1"]
+ALLOWED_HOSTS = ["localhost", "127.0.0.1","https://adevrtisemet-weside-2.onrender.com"]
 INSTALLED_APPS = [
     "django.contrib.auth", "django.contrib.contenttypes",
     "rest_framework", "rest_framework.authtoken", "corsheaders", "ads",
@@ -26,8 +26,11 @@ else:
     }}
 AUTH_PASSWORD_VALIDATORS = [{"NAME": "django.contrib.auth.password_validation.MinimumLengthValidator"}]
 DEFAULT_AUTO_FIELD = "django.db.models.BigAutoField"
-CORS_ALLOWED_ORIGINS = ["http://localhost:5173"]  # the React dev server
+CORS_ALLOWED_ORIGINS = ["http://localhost:5173","https://projectadslive.netlify.app/"]  # the React dev server
 MEDIA_URL = "/media/"
 MEDIA_ROOT = BASE_DIR / "media"  # uploaded images are saved here
 USE_TZ = True
 REST_FRAMEWORK = {"DEFAULT_AUTHENTICATION_CLASSES": ["rest_framework.authentication.TokenAuthentication"], "DEFAULT_RENDERER_CLASSES": ["rest_framework.renderers.JSONRenderer"]}
+CSRF_TRUSTED_ORIGINS = [
+    "https://projectadslive.netlify.app/",    
+]
