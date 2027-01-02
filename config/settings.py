@@ -8,7 +8,11 @@ SECRET_KEY = os.getenv(
 )
 # DEBUG = os.getenv("DEBUG", "0") == "1"  # set DEBUG=0 in production
 DEBUG = False  # local use only
-ALLOWED_HOSTS = ["localhost", "127.0.0.1", "adevrtisemet-weside-2.onrender.com"]
+ALLOWED_HOSTS = [
+    "localhost",
+    "127.0.0.1",
+    "adevrtisemet-weside-3.onrender.com",
+]
 INSTALLED_APPS = [
     "django.contrib.auth",
     "django.contrib.contenttypes",
